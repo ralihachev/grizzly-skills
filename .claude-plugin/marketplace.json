@@ -1,0 +1,12 @@
+{
+  "name": "grizzly-skills",
+  "owner": { "name": "Roman Likhachev", "url": "https://www.grizzlytemplates.com" },
+  "plugins": [
+    {
+      "name": "grizzly-skills",
+      "source": "./",
+      "description": "Nine free skills for everyday work: weekly review, meeting notes, order emails, writing in your voice, content repurposing, flashcards, Notion templates and an AI visibility check.",
+      "version": "1.0.0"
+    }
+  ]
+}
