@@ -25,6 +25,12 @@ Install the plugin, then ask for the task in normal words. The right skill loads
 /plugin install grizzly-skills@grizzly-skills
 ```
 
+**Other agents (Codex, Cursor and others that read SKILL.md), via [skills.sh](https://skills.sh):**
+
+```
+npx skills add ralihachev/grizzly-skills
+```
+
 **Claude.ai and the desktop app:** install Grizzly Skills from the plugin directory, or download a single skill as a zip from its page on [grizzlytemplates.com/claude-skills](https://www.grizzlytemplates.com/claude-skills) and upload it in Customize > Skills.
 
 **ChatGPT and Gemini:** most skill pages on the site also have a version with setup steps for custom GPTs and Gems.
