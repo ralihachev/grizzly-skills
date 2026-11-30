@@ -14,6 +14,8 @@ Nine free skills for everyday work, made by Roman Likhachev ([Grizzly Templates]
 | `notion-template-builder` | Designs a Notion system (databases, relations, views, dashboard, sample rows) from a plain description, then builds it with the Notion connector or gives you a build sheet. | "Build me a Notion CRM for a freelance designer." |
 | `ai-visibility-check` | Checks whether ChatGPT, Claude, Perplexity and search engines can read a website: AI bots in robots.txt, firewall blocks, JavaScript-only pages, sitemap, schema and llms.txt. | "Can AI assistants read example.com?" |
 
+**No Claude?** `ai-visibility-check` also runs in the browser, free: [grizzlytemplates.com/ai-visibility/check](https://www.grizzlytemplates.com/ai-visibility/check). For every page and the fixes written for you (robots.txt, llms.txt, structured data per page), there's the [AI Visibility Report](https://www.grizzlytemplates.com/ai-visibility-report).
+
 ## How to use
 
 Install the plugin, then ask for the task in normal words. The right skill loads on its own. If it doesn't, mention the skill by name.

@@ -256,12 +256,16 @@ class Fetcher:
         for _ in range(max_redirects + 1):
             self._wait()
             self.count += 1
-            req = urllib.request.Request(current, headers={
-                "User-Agent": ua,
-                "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,text/plain;q=0.8,*/*;q=0.5",
-                "Accept-Language": "en;q=0.9",
-                "Accept-Encoding": "gzip, deflate",
-            })
+            try:
+                req = urllib.request.Request(current, headers={
+                    "User-Agent": ua,
+                    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,text/plain;q=0.8,*/*;q=0.5",
+                    "Accept-Language": "en;q=0.9",
+                    "Accept-Encoding": "gzip, deflate",
+                })
+            except ValueError as e:  # e.g. a template placeholder like '{{ site.url }}/sitemap.xml' in robots.txt
+                res["error"] = "invalid URL (%s)" % str(e)[:80]
+                break
             try:
                 resp = _OPENER.open(req, timeout=self.timeout)
                 status, headers = resp.status, resp.headers
@@ -542,6 +546,8 @@ def parse_sitemap(body):
 
 
 def sample(urls, n):
+    if n <= 0:
+        return []
     if len(urls) <= n:
         return list(urls)
     step = len(urls) / float(n)
